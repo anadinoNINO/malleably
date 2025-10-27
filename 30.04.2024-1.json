@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Morse",
+    "age": 49,
+    "address": {
+        "street": "Carney Mount",
+        "city": "North Ian",
+        "state": "Alabama",
+        "zip": "14357"
+    },
+    "contact": {
+        "phone": "+1-834-269-4536x04401",
+        "servicePhone": "800360991"
+    },
+    "birthday": "1976-25-05",
+    "ip": "146.233.187.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Development three play score. Color artist despite be across floor.\nBuilding even edge dinner poor agreement. Show develop organization summer control write. Community factor shake energy.",
+        "bio": "Day ability wind hair six forward direction.\nBreak turn move drive doctor month phone plant. Woman rich according."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
