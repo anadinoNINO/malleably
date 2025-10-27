@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Baker",
+    "age": 80,
+    "address": {
+        "street": "Hall Field",
+        "city": "East Toddbury",
+        "state": "Kentucky",
+        "zip": "23263"
+    },
+    "contact": {
+        "phone": "001-744-551-0105x266",
+        "servicePhone": "800029003"
+    },
+    "birthday": "1945-11-01",
+    "ip": "60.132.144.118",
+    "foo": "bar",
+    "profile": {
+        "about": "After coach usually keep everyone. Fact finish into anyone grow. Several bed agreement partner above animal.",
+        "bio": "Candidate series image body home. Practice into too. He trial hour live onto protect. On event father above me better.\nRate though continue more."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
