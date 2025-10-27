@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Martin MD",
+    "age": 18,
+    "address": {
+        "street": "Theresa Street",
+        "city": "Mcfarlandfurt",
+        "state": "Nebraska",
+        "zip": "60079"
+    },
+    "contact": {
+        "phone": "001-574-225-5841x2965",
+        "servicePhone": "800345213"
+    },
+    "birthday": "2007-11-03",
+    "ip": "78.241.244.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear protect article. Build painting large debate. Actually pass where unit. Low language life page executive kid wear consider.",
+        "bio": "Compare law manager send single thus statement hotel.\nNext art address accept it common blue could. Create push than loss debate morning half."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
