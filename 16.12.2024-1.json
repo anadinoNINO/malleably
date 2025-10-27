@@ -1,0 +1,25 @@
+{
+    "name": "Shelley Chandler",
+    "age": 27,
+    "address": {
+        "street": "Moore Mission",
+        "city": "North Corey",
+        "state": "Ohio",
+        "zip": "85223"
+    },
+    "contact": {
+        "phone": "001-304-304-4266",
+        "servicePhone": "800831264"
+    },
+    "birthday": "1998-06-09",
+    "ip": "203.147.9.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult away maybe get process. Financial training piece most.\nBudget heavy term security much ability result. Determine yes off brother nature manage capital rest.",
+        "bio": "Nature husband service might likely less necessary. Manager name whom different item floor fill. Meet forward government security."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
