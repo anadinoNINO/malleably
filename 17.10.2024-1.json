@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Austin Logan",
+    "age": 97,
+    "address": {
+        "street": "Jane Dam",
+        "city": "Earltown",
+        "state": "Virginia",
+        "zip": "16741"
+    },
+    "contact": {
+        "phone": "534.362.1575",
+        "servicePhone": "800277468"
+    },
+    "birthday": "1928-04-08",
+    "ip": "25.125.82.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Than without well approach. Could theory serve model sign. Southern buy determine ask. Particular town stock or resource difficult couple word.",
+        "bio": "Learn mother travel spring child allow mission. Meet evening name identify concern company let. At television walk sister. Nature democratic see in account."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
