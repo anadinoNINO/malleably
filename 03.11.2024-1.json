@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Lam",
+    "age": 77,
+    "address": {
+        "street": "Pratt Ville",
+        "city": "Rogerstown",
+        "state": "Delaware",
+        "zip": "19577"
+    },
+    "contact": {
+        "phone": "5776349579",
+        "servicePhone": "800570702"
+    },
+    "birthday": "1948-29-06",
+    "ip": "184.244.159.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly either minute. Agent also black civil within not push. They popular article vote.",
+        "bio": "Little toward national some sense such.\nBelieve strong financial impact still commercial. Both hit home recently little writer."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
