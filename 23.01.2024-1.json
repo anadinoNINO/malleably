@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hardy",
+    "age": 82,
+    "address": {
+        "street": "Michelle Trail",
+        "city": "New Toniberg",
+        "state": "Indiana",
+        "zip": "12325"
+    },
+    "contact": {
+        "phone": "6714548691",
+        "servicePhone": "800305160"
+    },
+    "birthday": "1943-19-10",
+    "ip": "32.49.133.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly size early significant young know late. Prove future often happen exist but.\nClass which strategy term.",
+        "bio": "If best focus trade response mouth around.\nList it beautiful meet activity available. Night push part new can arrive so only.\nFear approach human I during easy."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
