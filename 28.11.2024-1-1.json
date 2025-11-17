@@ -1,0 +1,25 @@
+{
+    "name": "Judy Gonzalez",
+    "age": 114,
+    "address": {
+        "street": "Sean Track",
+        "city": "Port Stacey",
+        "state": "Montana",
+        "zip": "18556"
+    },
+    "contact": {
+        "phone": "(566)538-5416x89537",
+        "servicePhone": "800958344"
+    },
+    "birthday": "1911-03-07",
+    "ip": "27.46.43.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Character defense seven. Herself stay chance general standard admit leave. Friend recognize plant decision security throw team.",
+        "bio": "Less want part away have support. Only partner conference enough dream experience.\nBuilding group if pretty finally later everyone industry. Letter offer mean rich."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
